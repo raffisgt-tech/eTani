@@ -11,7 +11,7 @@ eTani is a prototype built for the **GDGoC ITB 2026** competition. It is a web a
 ---
 ## 📸 Preview
 
-![eTani Preview](preview.png)
+![eTani Preview](docs/preview.png)
 
 ---
 
