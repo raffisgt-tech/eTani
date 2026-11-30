@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+
+<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>eTani - Intelijen Harga &amp; Pasar Pertanian</title><link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@600;700&amp;family=Nunito+Sans:wght@600;700&amp;family=Open+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; } @keyframes ticker { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } } .animate-ticker { display: inline-flex; white-space: nowrap; animation: ticker 28s linear infinite; } .animate-ticker:hover { animation-play-state: paused; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "error": "#ba1a1a",
+          "surface-container-low": "#eff4ff",
+          "on-tertiary-fixed": "#370e00",
+          "surface-container-highest": "#d9e3f6",
+          "inverse-primary": "#80d5cb",
+          "on-tertiary": "#ffffff",
+          "surface-container-high": "#dee9fc",
+          "on-secondary-fixed-variant": "#444b00",
+          "primary": "#005c55",
+          "primary-fixed-dim": "#80d5cb",
+          "surface-dark": "#1E293B",
+          "secondary-fixed": "#dced47",
+          "secondary-container": "#d9ea44",
+          "surface-variant": "#d9e3f6",
+          "surface-dim": "#d0dbed",
+          "outline-variant": "#bdc9c6",
+          "tertiary-fixed": "#ffdbce",
+          "error-container": "#ffdad6",
+          "on-tertiary-container": "#ffe5db",
+          "on-surface-variant": "#3e4947",
+          "inverse-surface": "#27313f",
+          "surface-container-lowest": "#ffffff",
+          "on-error-container": "#93000a",
+          "surface-bright": "#f8f9ff",
+          "on-surface": "#121c2a",
+          "policy-info": "#2563EB",
+          "surface-light": "#FFFFFF",
+          "background": "#f8f9ff",
+          "on-primary-fixed-variant": "#00504a",
+          "on-tertiary-fixed-variant": "#72361b",
+          "on-primary-container": "#a3faef",
+          "price-up": "#16A34A",
+          "on-error": "#ffffff",
+          "primary-dark": "#2DD4BF",
+          "surface-container": "#e6eeff",
+          "on-secondary-container": "#5f6800",
+          "on-primary": "#ffffff",
+          "outline": "#6e7977",
+          "tertiary-container": "#9c573a",
+          "border-light": "#E2E8F0",
+          "on-primary-fixed": "#00201d",
+          "text-muted": "#64748B",
+          "on-secondary-fixed": "#1a1e00",
+          "tertiary": "#7f4025",
+          "tertiary-fixed-dim": "#ffb598",
+          "primary-container": "#0f766e",
+          "price-down": "#DC2626",
+          "on-secondary": "#ffffff",
+          "border-dark": "#334155",
+          "base-dark": "#0F172A",
+          "price-warning": "#D97706",
+          "surface-tint": "#006a63",
+          "inverse-on-surface": "#eaf1ff",
+          "primary-fixed": "#9cf2e8",
+          "text-muted-dark": "#94A3B8",
+          "secondary": "#5a6400",
+          "on-background": "#121c2a",
+          "base-light": "#F8FAFC",
+          "surface": "#f8f9ff",
+          "secondary-fixed-dim": "#c0d029"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "margin": "1rem",
+          "margin-md": "1.5rem",
+          "gutter": "1rem",
+          "space-md": "0.75rem",
+          "space-sm": "0.5rem",
+          "margin-lg": "2rem",
+          "gutter-lg": "1.5rem",
+          "space-xs": "0.25rem",
+          "space-xl": "1.5rem",
+          "space-3xl": "3rem",
+          "space-2xl": "2rem",
+          "space-lg": "1rem"
+        },
+        "fontFamily": {
+          "label-md": ["Open Sans"],
+          "display": ["Epilogue"],
+          "display-mobile": ["Epilogue"],
+          "body-sm": ["Open Sans"],
+          "body-md": ["Open Sans"],
+          "price-lg": ["Open Sans"],
+          "price-md": ["Open Sans"],
+          "headline-lg-mobile": ["Epilogue"],
+          "headline-sm": ["Nunito Sans"],
+          "body-lg": ["Open Sans"],
+          "headline-lg": ["Epilogue"],
+          "label-sm": ["Open Sans"],
+          "headline-md": ["Nunito Sans"]
+        },
+        "fontSize": {
+          "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+          "display": ["48px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+          "display-mobile": ["32px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+          "body-sm": ["14px", { "lineHeight": "20px", "letterSpacing": "0.005em", "fontWeight": "400" }],
+          "body-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }],
+          "price-lg": ["32px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+          "price-md": ["20px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "600" }],
+          "headline-lg-mobile": ["28px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+          "headline-sm": ["20px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "600" }],
+          "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "400" }],
+          "headline-lg": ["36px", { "lineHeight": "42px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+          "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+          "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }]
+        }
+      }
+    }
+  };</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 z-50 bg-surface-light/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(15,23,42,0.04)]"><div class="h-16 max-w-[1200px] mx-auto px-margin lg:px-space-2xl flex items-center justify-between gap-space-lg"><div class="flex items-center gap-space-md"><img alt="eTani Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCkJjzWtUCsMjMuC3OYB9OvIj2yvYx88zNm-mxwGH6hDyKoGjfL7NdHqc-1Ymlutr7FDAwY3nV4V4Us2rUsMDhW6xEPn8-Kq-hO7VC8aGdGRajT5n6tzwFrBO3S8dJoxVARXMpuimoST_gahNQ88PCjnOLK1DDUxw6snVYH_fZUPAqlND2i412TuceWXUn9lMowJFY77UfkuTTxp1xQbRptT_Eg0Nv7zwKzzPo_Ub6t"/><a class="font-headline-md text-headline-md font-bold tracking-tight text-primary hover:opacity-90 transition-opacity" data-path="harga" href="#">eTani</a></div><nav class="hidden md:flex items-center p-space-xs rounded-xl bg-surface-container-low/60" data-active-classes="bg-primary-container text-on-primary-container font-label-md text-label-md rounded-xl shadow-sm"><a class="px-space-md py-space-xs font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors rounded-xl" data-path="harga" href="#">Harga</a><a class="px-space-md py-space-xs font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors rounded-xl" data-path="pasar" href="#">Pasar</a><a aria-current="page" class="px-space-md py-space-xs transition-colors bg-primary-container text-on-primary-container font-label-md text-label-md rounded-xl shadow-sm" data-path="berita" href="#">Berita</a><a class="px-space-md py-space-xs font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors rounded-xl" data-path="kalkulator" href="#">Kalkulator</a></nav><div class="flex items-center gap-space-sm"><a class="hidden sm:inline-flex items-center justify-center h-[44px] px-space-md font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all rounded-xl" data-path="daftar" href="#">Daftar</a><a class="inline-flex items-center justify-center h-[44px] px-space-lg bg-primary text-on-primary font-label-md text-label-md rounded-xl hover:bg-primary-container hover:text-on-primary-container transition-all shadow-sm active:scale-95" data-path="masuk" href="#">Masuk</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ml-space-xs shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div><div class="w-full overflow-hidden bg-surface-container-high/70 backdrop-blur-md border-t border-b border-surface-variant/40 py-1.5 px-margin lg:px-space-2xl"><div class="max-w-[1200px] mx-auto flex items-center gap-space-md overflow-hidden"><div class="flex items-center gap-space-xs shrink-0 pr-space-sm border-r border-outline-variant/40"><span class="inline-block w-2 h-2 rounded-full bg-price-up animate-pulse"></span><span class="font-label-sm text-label-sm font-bold text-on-surface uppercase tracking-wider">Live Brebes</span></div><div class="overflow-hidden relative w-full flex items-center"><div class="animate-ticker flex items-center gap-space-xl text-on-surface-variant font-label-sm text-label-sm"><div class="flex items-center gap-space-xs shrink-0"><span>Bawang Merah Super:</span><strong class="text-on-surface font-price-md text-label-md">Rp 32.500/kg</strong><span class="text-price-up font-semibold flex items-center"><span class="material-symbols-outlined text-[16px]">arrow_drop_up</span>+3,8%</span></div><div class="flex items-center gap-space-xs shrink-0"><span>Bawang Merah Medium:</span><strong class="text-on-surface font-price-md text-label-md">Rp 27.000/kg</strong><span class="text-price-up font-semibold flex items-center"><span class="material-symbols-outlined text-[16px]">arrow_drop_up</span>+1,5%</span></div><div class="flex items-center gap-space-xs shrink-0"><span>Cabai Rawit Merah:</span><strong class="text-on-surface font-price-md text-label-md">Rp 48.000/kg</strong><span class="text-price-down font-semibold flex items-center"><span class="material-symbols-outlined text-[16px]">arrow_drop_down</span>-2,1%</span></div><div class="flex items-center gap-space-xs shrink-0"><span>Cabai Merah Keriting:</span><strong class="text-on-surface font-price-md text-label-md">Rp 36.000/kg</strong><span class="text-price-up font-semibold flex items-center"><span class="material-symbols-outlined text-[16px]">arrow_drop_up</span>+0,9%</span></div><div class="flex items-center gap-space-xs shrink-0"><span>Bawang Merah Super:</span><strong class="text-on-surface font-price-md text-label-md">Rp 32.500/kg</strong><span class="text-price-up font-semibold flex items-center"><span class="material-symbols-outlined text-[16px]">arrow_drop_up</span>+3,8%</span></div><div class="flex items-center gap-space-xs shrink-0"><span>Bawang Merah Medium:</span><strong class="text-on-surface font-price-md text-label-md">Rp 27.000/kg</strong><span class="text-price-up font-semibold flex items-center"><span class="material-symbols-outlined text-[16px]">arrow_drop_up</span>+1,5%</span></div><div class="flex items-center gap-space-xs shrink-0"><span>Cabai Rawit Merah:</span><strong class="text-on-surface font-price-md text-label-md">Rp 48.000/kg</strong><span class="text-price-down font-semibold flex items-center"><span class="material-symbols-outlined text-[16px]">arrow_drop_down</span>-2,1%</span></div><div class="flex items-center gap-space-xs shrink-0"><span>Cabai Merah Keriting:</span><strong class="text-on-surface font-price-md text-label-md">Rp 36.000/kg</strong><span class="text-price-up font-semibold flex items-center"><span class="material-symbols-outlined text-[16px]">arrow_drop_up</span>+0,9%</span></div></div></div></div></div></header><main class="w-full pt-[98px] bg-surface"><div class="flex flex-col w-full">
+<div class="max-w-[1200px] mx-auto px-margin lg:px-space-2xl py-space-xl md:py-space-2xl w-full">
+<!-- Header Section -->
+<header class="flex flex-col items-start gap-space-sm mb-space-2xl max-w-4xl">
+<div class="inline-flex items-center gap-space-xs px-space-md py-1 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm font-bold shadow-sm">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+<span>Pusat Regulasi &amp; Warta Resmi Sentra Pertanian</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg font-bold text-on-surface tracking-tight">
+        Kabar Pasar &amp; Kebijakan Pangan
+      </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed max-w-[68ch]">
+        Informasi kebijakan harga acuan pemerintah (HAP), regulasi distribusi logistik, dan dinamika pasar terkini langsung dari sumber resmi JDIH Kementan, Bapanas, dan pantauan sentra lokal.
+      </p>
+</header>
+<!-- Category Filter Tabs -->
+<div class="w-full overflow-x-auto pb-space-sm mb-space-xl">
+<div class="flex items-center gap-space-sm min-w-max" id="category-tabs">
+<button class="px-space-md py-space-xs rounded-xl font-label-md text-label-md bg-primary text-on-primary shadow-sm hover:opacity-95 transition-all">
+          Semua Kabar <span class="ml-1 opacity-80">(8)</span>
+</button>
+<button class="px-space-md py-space-xs rounded-xl font-label-md text-label-md bg-surface-container-low text-on-surface hover:bg-surface-container transition-all flex items-center gap-space-xs">
+<span>Kebijakan &amp; Regulasi</span>
+<span class="w-2 h-2 rounded-full bg-policy-info"></span>
+<span class="text-on-surface-variant font-normal">(3)</span>
+</button>
+<button class="px-space-md py-space-xs rounded-xl font-label-md text-label-md bg-surface-container-low text-on-surface hover:bg-surface-container transition-all">
+          Tren &amp; Analisis Harga <span class="text-on-surface-variant font-normal">(2)</span>
+</button>
+<button class="px-space-md py-space-xs rounded-xl font-label-md text-label-md bg-surface-container-low text-on-surface hover:bg-surface-container transition-all">
+          Logistik &amp; Distribusi <span class="text-on-surface-variant font-normal">(2)</span>
+</button>
+<button class="px-space-md py-space-xs rounded-xl font-label-md text-label-md bg-surface-container-low text-on-surface hover:bg-surface-container transition-all">
+          Panduan Petani <span class="text-on-surface-variant font-normal">(1)</span>
+</button>
+</div>
+</div>
+<!-- Search & Filter Controls -->
+<section class="bg-surface-container-lowest p-space-md md:p-space-lg rounded-xl shadow-sm mb-space-2xl">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-md items-center">
+<!-- Input Search -->
+<div class="md:col-span-6 relative flex items-center">
+<span class="material-symbols-outlined absolute left-space-md text-outline pointer-events-none text-[20px]">search</span>
+<input class="w-full h-[48px] pl-11 pr-space-md rounded-xl bg-surface-container-low text-on-surface font-body-sm text-body-sm placeholder:text-text-muted focus:outline-none focus:ring-2 focus:ring-primary transition-all" id="searchInput" placeholder="Cari nomor regulasi, komoditas (misal: cabai, bawang merah), atau kebijakan..." type="text"/>
+</div>
+<!-- Filter Sumber Dropdown -->
+<div class="md:col-span-3">
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-space-md text-outline pointer-events-none text-[18px]">account_balance</span>
+<select class="w-full h-[48px] pl-11 pr-space-lg rounded-xl bg-surface-container-low text-on-surface font-label-sm text-label-sm appearance-none focus:outline-none focus:ring-2 focus:ring-primary transition-all cursor-pointer">
+<option value="all">Semua Sumber (JDIH, Bapanas, PIHPS)</option>
+<option value="jdih">JDIH Kementan RI</option>
+<option value="bapanas">Badan Pangan Nasional (Bapanas)</option>
+<option value="bmkg">BMKG Klimatologi</option>
+</select>
+<span class="material-symbols-outlined absolute right-space-md text-outline pointer-events-none text-[18px]">expand_more</span>
+</div>
+</div>
+<!-- Sort Option Dropdown -->
+<div class="md:col-span-3">
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-space-md text-outline pointer-events-none text-[18px]">swap_vert</span>
+<select class="w-full h-[48px] pl-11 pr-space-lg rounded-xl bg-surface-container-low text-on-surface font-label-sm text-label-sm appearance-none focus:outline-none focus:ring-2 focus:ring-primary transition-all cursor-pointer">
+<option value="newest">Paling Baru Ditayangkan</option>
+<option value="priority">Prioritas Kebijakan</option>
+<option value="impact">Dampak Tertinggi Petani</option>
+</select>
+<span class="material-symbols-outlined absolute right-space-md text-outline pointer-events-none text-[18px]">expand_more</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Main Content Grid (Feed + Sidebar) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-2xl items-start">
+<!-- Primary Feed Column (8 cols on lg) -->
+<main class="lg:col-span-8 flex flex-col gap-space-xl">
+<!-- FEATURED / HIGHLIGHT CARD (High Value Policy Impact) -->
+<article class="relative bg-surface-container-lowest rounded-xl shadow-md overflow-hidden transition-all hover:shadow-xl group">
+<!-- Top subtle decorative accent bar -->
+<div class="h-1.5 w-full bg-gradient-to-r from-primary via-primary-fixed-dim to-policy-info"></div>
+<div class="p-space-lg md:p-space-xl flex flex-col gap-space-md">
+<!-- Metadata & Freshness Badges -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="inline-flex items-center gap-1 bg-blue-50 text-policy-info font-label-sm text-label-sm px-3 py-1 rounded-full font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-policy-info"></span>
+                  Kebijakan Pemerintah · Resmi
+                </span>
+<span class="inline-flex items-center gap-1 bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm px-2.5 py-1 rounded-full">
+<span class="material-symbols-outlined text-[14px]">policy</span>
+                  JDIH Kementan RI · Permentan No. 17/2024
+                </span>
+</div>
+<time class="font-body-sm text-body-sm text-text-muted tabular-nums">
+                Diterbitkan: 24 Okt 2024 · 09:30 WIB
+              </time>
+</div>
+<!-- Headline -->
+<h2 class="font-headline-md text-headline-md font-bold text-on-surface leading-tight group-hover:text-primary transition-colors">
+              Penetapan Harga Acuan Pembelian (HAP) Cabai Rawit Merah Tingkat Petani Resmi Dinaikkan Menjadi Rp 45.000/kg
+            </h2>
+<!-- Editorial Summary -->
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Kementerian Pertanian bersama Badan Pangan Nasional resmi menetapkan batas bawah HAP cabai rawit merah guna melindungi petani sentra dari anjloknya harga saat panen raya. Pembeli skala besar diwajibkan mematuhi standar dasar ini.
+            </p>
+<!-- Key Impact Highlights Bar for Farmers -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col md:flex-row md:items-center justify-between gap-space-sm">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="inline-flex items-center gap-1 px-space-sm py-1 rounded-lg bg-surface-container-lowest font-label-sm text-label-sm text-on-surface font-semibold shadow-xs">
+<span class="material-symbols-outlined text-[16px] text-primary">price_check</span>
+                  Batas Bawah HAP: <strong class="text-primary tabular-nums">Rp 45.000/kg</strong>
+</span>
+<span class="inline-flex items-center gap-1 px-space-sm py-1 rounded-lg bg-surface-container-lowest font-label-sm text-label-sm text-on-surface-variant font-medium">
+<span class="material-symbols-outlined text-[16px] text-outline">location_on</span>
+                  Berlaku Efektif: Sentra Jateng &amp; Jabar
+                </span>
+</div>
+<!-- Accent lime badge: STRICTLY ONE SINGLE INSTANCE per design.md -->
+<span class="inline-flex items-center gap-1 px-space-md py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-bold shadow-xs whitespace-nowrap">
+                ★ Dampak: Jaminan Nilai Jual Panen Adil
+              </span>
+</div>
+<!-- Interactive Action Links -->
+<div class="flex flex-wrap items-center justify-between gap-space-md pt-space-xs">
+<a class="inline-flex items-center gap-1.5 font-label-md text-label-md text-primary font-bold hover:underline underline-offset-4" href="#">
+<span>Baca Dokumen Resmi (JDIH Kementan)</span>
+<span class="material-symbols-outlined text-[16px]">open_in_new</span>
+</a>
+<a class="inline-flex items-center justify-center gap-space-xs px-space-lg h-[44px] rounded-xl bg-primary text-on-primary font-label-md text-label-md font-semibold hover:bg-primary-container hover:text-on-primary-container transition-all active:scale-[0.97] shadow-sm" href="#">
+<span>Bandingkan di Kalkulator Harga</span>
+<span class="material-symbols-outlined text-[18px]">trending_up</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Feed List Heading & Counter -->
+<div class="flex items-center justify-between pt-space-md">
+<span class="font-label-sm text-label-sm uppercase font-bold tracking-wider text-text-muted">
+            Warta Sentra &amp; Dinamika Lapangan Terverifikasi
+          </span>
+<span class="font-body-sm text-body-sm text-text-muted">
+            Menampilkan 4 dari 8 laporan
+          </span>
+</div>
+<!-- News Feed Cards Container -->
+<div class="flex flex-col gap-space-lg">
+<!-- Card 1: Harga & Pasar -->
+<article class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col md:flex-row gap-space-lg group">
+<div class="w-full md:w-44 h-36 rounded-lg bg-surface-container-high overflow-hidden shrink-0 relative">
+<img alt="Panen Cabai Rawit Brebes" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Harvest of fresh bright red chili peppers neatly arranged in crates at Brebes traditional market, cinematic natural warm sunlight, high detail harvest agricultural photography with teal crate background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuASIpdcixTeMMF3Gn5gVQMEMaBVgtfz_0rQxi0ixwMMxjkLPxlbjTV0MIMyttsBNh4Ea54QulgmyMQad-G_zhxNg_tDYxIoSVeronc7WZ4xKm5KtVAe-yoanfZNL4cSQJ17sty3yaveB6j2Fte99dQjD6a_IXPyVAahFrQgg9sZKkyCyQcnkNzv6FoflrwSX55usk8GRo_D6D3WzSknSwX441SLahGbqXFfSxJuqcU"/>
+<span class="absolute top-2 left-2 bg-surface-dark/80 backdrop-blur-md text-surface-bright text-[11px] font-semibold px-2 py-0.5 rounded">
+                Pasokan
+              </span>
+</div>
+<div class="flex flex-col justify-between flex-1 gap-space-sm">
+<div class="flex flex-col gap-1">
+<div class="flex items-center justify-between gap-space-xs">
+<span class="font-label-sm text-label-sm font-semibold text-price-up inline-flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">insights</span>
+                    Analisis Harga
+                  </span>
+<span class="font-body-sm text-body-sm text-text-muted tabular-nums">23 Okt 2024</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface leading-snug group-hover:text-primary transition-colors">
+                  Pasokan Cabai Rawit dari Brebes &amp; Wonosobo Meningkat 18%, Fluktuasi Harian Mulai Terkendali
+                </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+                  Puncak petik panen minggu ketiga Oktober mulai menstabilkan disparitas harga antara pasar sentra produksi dan pasar induk grosir Jabodetabek.
+                </p>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-label-sm text-label-sm text-text-muted">
+                  Sumber: <strong class="text-on-surface-variant font-semibold">Panel Harga Bapanas RI</strong>
+</span>
+<a class="inline-flex items-center gap-1 font-label-sm text-label-sm text-primary font-bold hover:underline" href="#">
+<span>Baca sumber Bapanas</span>
+<span class="material-symbols-outlined text-[14px]">open_in_new</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Card 2: Kebijakan Logistik -->
+<article class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col md:flex-row gap-space-lg group">
+<div class="w-full md:w-44 h-36 rounded-lg bg-surface-container-high overflow-hidden shrink-0 relative">
+<img alt="Fasilitasi Distribusi Pangan Bawang dan Cabai" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Logistics truck loaded with fresh shallot bags being inspected at distribution port, clean daylight, sharp professional documentary agricultural supply chain style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6_8O_Ce780MzWyCIVFJ_LrPvmwe7BfhEY4Sdej7t9ZrRcUKsXnvURn04Bk-S5iK00ETYQuwnt2iriXOG4WBStwWvPwNUn11dxp0plVfruq00hxliGiC420wuWNTGIJ5GLSO9cTc0rjTc-eTeJVoGlsE4WK8WaFbZk7qnxmUDkvqR2RkwA-9aw9RowW5LKpqnqmPpgRnemYhcMBtmICnVUiRnx0UMCWVjM5iuoD84"/>
+<span class="absolute top-2 left-2 bg-policy-info text-white text-[11px] font-semibold px-2 py-0.5 rounded">
+                Subsidi 70%
+              </span>
+</div>
+<div class="flex flex-col justify-between flex-1 gap-space-sm">
+<div class="flex flex-col gap-1">
+<div class="flex items-center justify-between gap-space-xs">
+<span class="font-label-sm text-label-sm font-semibold text-policy-info inline-flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">local_shipping</span>
+                    Kebijakan Distribusi
+                  </span>
+<span class="font-body-sm text-body-sm text-text-muted tabular-nums">22 Okt 2024</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface leading-snug group-hover:text-primary transition-colors">
+                  Subsidi Fasilitasi Distribusi Pangan (FDP) Dibuka untuk Pengiriman Antar-Pulau Komoditas Bawang &amp; Cabai
+                </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+                  Fasilitas penggantian ongkos angkut riil hingga 70% disediakan bagi kelompok tani dan koperasi yang mendistribusikan komoditas dari daerah surplus ke daerah defisit.
+                </p>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-label-sm text-label-sm text-text-muted">
+                  Sumber: <strong class="text-on-surface-variant font-semibold">Bapanas RI &amp; Dinas Ketahanan Pangan</strong>
+</span>
+<a class="inline-flex items-center gap-1 font-label-sm text-label-sm text-primary font-bold hover:underline" href="#">
+<span>Baca sumber Bapanas</span>
+<span class="material-symbols-outlined text-[14px]">open_in_new</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Card 3: Kebijakan & Regulasi Sarana -->
+<article class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col md:flex-row gap-space-lg group">
+<div class="w-full md:w-44 h-36 rounded-lg bg-surface-container-high overflow-hidden shrink-0 relative">
+<img alt="Timbangan Digital Standar Gapoktan Brebes" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Digital weighing scale in Indonesian rural farming cooperative weighing fresh red shallot yields, modern agricultural metrology tool, sharp clean lighting, realistic authentic farm setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZEoDw2xkJpXLSt_OofHORz7f7FJB-E5HSuO_jDamADhXw5bpqdHzm8JCPViffbAjAOoqPExMohdS8yyrShm5xpFwiFAiPPFAykCaA8uHQ4BrVx5yrts5MQggsP3O2QE9PjOuDoF2PGOkKcPYLfRtSIg_rL3ATrbiNdCch5w4DrvHn4KDMqs_FTOoznDy97UDj-ZUUNwQiJQ1M6HOcziOEz3l12I4b-p9dL4JsWSo"/>
+<span class="absolute top-2 left-2 bg-surface-container-highest text-on-surface font-semibold text-[11px] px-2 py-0.5 rounded">
+                Standarisasi
+              </span>
+</div>
+<div class="flex flex-col justify-between flex-1 gap-space-sm">
+<div class="flex flex-col gap-1">
+<div class="flex items-center justify-between gap-space-xs">
+<span class="font-label-sm text-label-sm font-semibold text-policy-info inline-flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">balance</span>
+                    Kebijakan Petani
+                  </span>
+<span class="font-body-sm text-body-sm text-text-muted tabular-nums">20 Okt 2024</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface leading-snug group-hover:text-primary transition-colors">
+                  Juknis Bantuan Sarana Timbangan Digital Terstandarisasi bagi Gapoktan Sentra Bawang Brebes
+                </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+                  Pemerintah mempercepat digitalisasi pos timbang desa guna mencegah praktik pemotongan tara timbangan berlebih oleh tengkulak nakal di sentra panen.
+                </p>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-label-sm text-label-sm text-text-muted">
+                  Sumber: <strong class="text-on-surface-variant font-semibold">Kementan JDIH · SE Ditjen Hortikultura</strong>
+</span>
+<a class="inline-flex items-center gap-1 font-label-sm text-label-sm text-primary font-bold hover:underline" href="#">
+<span>Baca dokumen SE</span>
+<span class="material-symbols-outlined text-[14px]">open_in_new</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Card 4: Tren & Musim -->
+<article class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm hover:shadow-md transition-all flex flex-col md:flex-row gap-space-lg group">
+<div class="w-full md:w-44 h-36 rounded-lg bg-surface-container-high overflow-hidden shrink-0 relative">
+<img alt="Prakiraan Iklim BMKG Sentra Pantura" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Distant rain clouds forming over fertile agricultural valley in Central Java, irrigation canal and raised agricultural beds, authentic rural Indonesian agronomy landscape." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnCDWEPLZVZdkbCzDuRkuyhlcB7Whyy6YaaG0dcZ7npZGqVjTH2DrJsyHYIZb30CqrBB1fUAKbbBsFRleOKO_PfbvCX-mSKMu0BEzbPGLl4IQkPEhphxXvIb3sxXgeBci5L0oNmqJHwDK4wQoqbpzv-NvCiEZVumYM8FAsKBOJO7dPM0fcmUjDYioiC7woiw3sJmQ1W2frjnopOBcO4w6e3BqIU6JagBcB1havxts"/>
+<span class="absolute top-2 left-2 bg-surface-dark/80 backdrop-blur-md text-surface-bright text-[11px] font-semibold px-2 py-0.5 rounded">
+                Iklim
+              </span>
+</div>
+<div class="flex flex-col justify-between flex-1 gap-space-sm">
+<div class="flex flex-col gap-1">
+<div class="flex items-center justify-between gap-space-xs">
+<span class="font-label-sm text-label-sm font-semibold text-tertiary-container inline-flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">cloud</span>
+                    Prakiraan Iklim &amp; Tanam
+                  </span>
+<span class="font-body-sm text-body-sm text-text-muted tabular-nums">19 Okt 2024</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface leading-snug group-hover:text-primary transition-colors">
+                  BMKG Rilis Awal Musim Hujan Wilayah Pantura Barat: Petani Diimbau Atur Pola Tanam Hortikultura
+                </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+                  Curah hujan diprediksi meningkat pada awal November. Petani cabai dianjurkan memperkuat drainase bedengan dan memantau risiko penyakit antraknosa.
+                </p>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-label-sm text-label-sm text-text-muted">
+                  Sumber: <strong class="text-on-surface-variant font-semibold">BMKG Stasiun Klimatologi Jateng</strong>
+</span>
+<a class="inline-flex items-center gap-1 font-label-sm text-label-sm text-primary font-bold hover:underline" href="#">
+<span>Baca rilis BMKG</span>
+<span class="material-symbols-outlined text-[14px]">open_in_new</span>
+</a>
+</div>
+</div>
+</article>
+</div>
+<!-- Pagination / Load More -->
+<div class="flex justify-center pt-space-md">
+<button class="px-space-xl py-3 rounded-xl bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-md text-label-md font-semibold transition-all shadow-sm active:scale-95 flex items-center gap-space-xs">
+<span>Muat Warta Lebih Lama</span>
+<span class="material-symbols-outlined text-[18px]">expand_more</span>
+</button>
+</div>
+</main>
+<!-- Sidebar / Aside Column (Wawasan Regulasi & Edukasi Petani) -->
+<aside class="lg:col-span-4 flex flex-col gap-space-lg w-full">
+<!-- Aside Card 1: Hak Petani -->
+<section class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center gap-space-sm text-primary">
+<span class="material-symbols-outlined text-[24px]">gavel</span>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">
+              Hak Petani dalam Penjualan
+            </h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Pemerintah melalui regulasi perdagangan hortikultura menetapkan perlindungan bagi produsen hulu:
+          </p>
+<ul class="flex flex-col gap-space-sm font-body-sm text-body-sm text-on-surface">
+<li class="flex items-start gap-space-sm p-space-xs rounded-lg hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">check_circle</span>
+<div>
+<strong class="font-semibold block">Standar Timbangan Tera Sah</strong>
+<span class="text-on-surface-variant text-[13px]">Wajib menggunakan alat ukur berstempel tera metrologi resmi.</span>
+</div>
+</li>
+<li class="flex items-start gap-space-sm p-space-xs rounded-lg hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">check_circle</span>
+<div>
+<strong class="font-semibold block">Hak Tolak Potongan Tara Sepihak</strong>
+<span class="text-on-surface-variant text-[13px]">Potongan kadar air atau kotoran harus sesuai uji sampel transparan.</span>
+</div>
+</li>
+<li class="flex items-start gap-space-sm p-space-xs rounded-lg hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">check_circle</span>
+<div>
+<strong class="font-semibold block">Acuan Batas Bawah HAP</strong>
+<span class="text-on-surface-variant text-[13px]">Pedoman negosiasi resmi agar pembeli tidak menekan harga di bawah biaya pokok.</span>
+</div>
+</li>
+</ul>
+<div class="pt-space-xs border-t border-surface-variant/40">
+<a class="font-label-sm text-label-sm text-primary font-bold hover:underline flex items-center gap-1" href="#">
+<span>Unduh Panduan Perlindungan Petani (PDF)</span>
+<span class="material-symbols-outlined text-[14px]">download</span>
+</a>
+</div>
+</section>
+<!-- Aside Card 2: Saluran Pengaduan Spekulasi -->
+<section class="bg-gradient-to-br from-surface-container-low to-surface-container p-space-lg rounded-xl shadow-sm flex flex-col gap-space-sm relative overflow-hidden">
+<div class="flex items-center gap-space-sm text-price-warning">
+<span class="material-symbols-outlined text-[24px]">support_agent</span>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">
+              Saluran Pengaduan
+            </h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Laporkan praktik kartel, pemotongan tara liar di luar batas wajar, atau pembelian di bawah ketetapan HAP resmi:
+          </p>
+<div class="flex flex-col gap-2 pt-1">
+<div class="bg-surface-container-lowest p-space-sm rounded-lg flex items-center justify-between">
+<div>
+<span class="text-[11px] font-bold text-text-muted uppercase">Hotline Satgas Pangan Polri</span>
+<span class="block font-price-md text-label-md font-bold text-on-surface tabular-nums">0812-8899-7711</span>
+</div>
+<span class="material-symbols-outlined text-primary">phone_in_talk</span>
+</div>
+<div class="bg-surface-container-lowest p-space-sm rounded-lg flex items-center justify-between">
+<div>
+<span class="text-[11px] font-bold text-text-muted uppercase">Bapanas Call Center</span>
+<span class="block font-price-md text-label-md font-bold text-on-surface tabular-nums">1500-244</span>
+</div>
+<span class="material-symbols-outlined text-primary">contact_support</span>
+</div>
+</div>
+<span class="font-label-sm text-[11px] text-text-muted text-center pt-1">
+            Layanan aduan aktif 24 jam · Bebas pulsa
+          </span>
+</section>
+<!-- Aside Card 3: Saran Baca Mutu SNI -->
+<section class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center gap-space-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[22px]">menu_book</span>
+<h3 class="font-headline-sm text-headline-sm font-bold">
+              Pedoman Mutu Nasional (SNI)
+            </h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Pahami grading komoditas agar hasil panen Anda dinilai pada kelas mutu tertinggi:
+          </p>
+<div class="flex flex-col gap-space-xs font-body-sm text-body-sm">
+<a class="p-space-sm rounded-lg hover:bg-surface-container-low transition-colors flex items-center justify-between group" href="#">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-outline text-[18px]">description</span>
+<span class="font-semibold text-on-surface group-hover:text-primary transition-colors">SNI 01-3158-1992: Bawang Merah</span>
+</div>
+<span class="material-symbols-outlined text-outline text-[16px]">chevron_right</span>
+</a>
+<a class="p-space-sm rounded-lg hover:bg-surface-container-low transition-colors flex items-center justify-between group" href="#">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-outline text-[18px]">description</span>
+<span class="font-semibold text-on-surface group-hover:text-primary transition-colors">SNI 01-4480-1998: Cabai Segar</span>
+</div>
+<span class="material-symbols-outlined text-outline text-[16px]">chevron_right</span>
+</a>
+</div>
+</section>
+<!-- Contextual Transparency Box -->
+<div class="p-space-md rounded-xl bg-surface-container-high/60 flex flex-col gap-1 text-center md:text-left">
+<div class="flex items-center justify-center md:justify-start gap-1 text-primary">
+<span class="material-symbols-outlined text-[16px]">info</span>
+<span class="font-label-sm text-label-sm font-bold">Integritas Data Regulasi</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Harga referensi, bukan harga transaksi. Berita dan regulasi dirangkum dari rilis resmi kementerian dan lembaga negara.
+          </p>
+<span class="font-label-sm text-[11px] text-text-muted mt-1">Data demo · eTani Tim Sigiters</span>
+</div>
+</aside>
+</div>
+</div>
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Interactive tab pills
+      const tabs = document.querySelectorAll('#category-tabs button');
+      tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          tabs.forEach(t => {
+            t.className = 'px-space-md py-space-xs rounded-xl font-label-md text-label-md bg-surface-container-low text-on-surface hover:bg-surface-container transition-all flex items-center gap-space-xs';
+          });
+          tab.className = 'px-space-md py-space-xs rounded-xl font-label-md text-label-md bg-primary text-on-primary shadow-sm hover:opacity-95 transition-all flex items-center gap-space-xs';
+        });
+      });
+
+      // Quick filter search feedback
+      const searchInput = document.getElementById('searchInput');
+      if (searchInput) {
+        searchInput.addEventListener('input', (e) => {
+          const val = e.target.value.toLowerCase();
+          const articles = document.querySelectorAll('article');
+          articles.forEach(art => {
+            const txt = art.innerText.toLowerCase();
+            art.style.display = txt.includes(val) ? '' : 'none';
+          });
+        });
+      }
+    });
+  </script>
+</div></main><footer class="w-full bg-surface-container-low shadow-[0_1px_8px_rgba(15,23,42,0.03)] py-space-xl mt-space-3xl"><div class="max-w-[1200px] mx-auto px-margin lg:px-space-2xl"><div class="flex flex-col md:flex-row items-center justify-between gap-space-lg"><div class="flex flex-col sm:flex-row items-center gap-space-md text-center sm:text-left"><span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-xl bg-surface-container-high font-label-sm text-label-sm text-on-surface font-semibold">Data demo · eTani Tim Sigiters</span><p class="font-body-sm text-body-sm text-on-surface-variant">Harga referensi, bukan harga transaksi.</p></div><div class="flex items-center gap-space-lg"><a class="font-label-sm text-label-sm text-primary hover:text-on-surface transition-colors underline-offset-4 hover:underline" href="https://pihps.bi.go.id" rel="noopener noreferrer" target="_blank">PIHPS Nasional</a><span class="text-outline-variant">•</span><a class="font-label-sm text-label-sm text-primary hover:text-on-surface transition-colors underline-offset-4 hover:underline" href="https://bapanas.go.id" rel="noopener noreferrer" target="_blank">Bapanas RI</a></div></div></div></footer></body></html>

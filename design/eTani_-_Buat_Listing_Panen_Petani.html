@@ -1,0 +1,561 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><title>eTani - Intelijen Harga &amp; Pasar Pertanian</title><link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@600;700&amp;family=Nunito+Sans:wght@600;700&amp;family=Open+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "secondary-container": "#d9ea44",
+          "surface-light": "#FFFFFF",
+          "on-secondary-fixed-variant": "#444b00",
+          "border-dark": "#334155",
+          "surface-dim": "#d0dbed",
+          "on-primary-fixed-variant": "#00504a",
+          "secondary": "#5a6400",
+          "surface-container-low": "#eff4ff",
+          "secondary-fixed": "#dced47",
+          "price-up": "#16A34A",
+          "surface-container": "#e6eeff",
+          "on-secondary-fixed": "#1a1e00",
+          "on-primary-fixed": "#00201d",
+          "inverse-on-surface": "#eaf1ff",
+          "tertiary-fixed-dim": "#ffb598",
+          "error-container": "#ffdad6",
+          "surface-container-high": "#dee9fc",
+          "on-tertiary-fixed-variant": "#72361b",
+          "primary": "#005c55",
+          "primary-container": "#0f766e",
+          "surface-container-lowest": "#ffffff",
+          "base-light": "#F8FAFC",
+          "error": "#ba1a1a",
+          "surface-bright": "#f8f9ff",
+          "inverse-primary": "#80d5cb",
+          "surface": "#f8f9ff",
+          "primary-fixed-dim": "#80d5cb",
+          "primary-dark": "#2DD4BF",
+          "on-tertiary": "#ffffff",
+          "border-light": "#E2E8F0",
+          "outline": "#6e7977",
+          "surface-tint": "#006a63",
+          "inverse-surface": "#27313f",
+          "price-down": "#DC2626",
+          "background": "#f8f9ff",
+          "on-surface": "#121c2a",
+          "on-error-container": "#93000a",
+          "surface-variant": "#d9e3f6",
+          "outline-variant": "#bdc9c6",
+          "price-warning": "#D97706",
+          "tertiary": "#7f4025",
+          "on-secondary": "#ffffff",
+          "on-secondary-container": "#5f6800",
+          "surface-container-highest": "#d9e3f6",
+          "surface-dark": "#1E293B",
+          "on-tertiary-container": "#ffe5db",
+          "on-tertiary-fixed": "#370e00",
+          "policy-info": "#2563EB",
+          "text-muted": "#64748B",
+          "text-muted-dark": "#94A3B8",
+          "on-background": "#121c2a",
+          "base-dark": "#0F172A",
+          "on-error": "#ffffff",
+          "on-surface-variant": "#3e4947",
+          "tertiary-container": "#9c573a",
+          "primary-fixed": "#9cf2e8",
+          "on-primary": "#ffffff",
+          "secondary-fixed-dim": "#c0d029",
+          "on-primary-container": "#a3faef",
+          "tertiary-fixed": "#ffdbce"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "space-lg": "1rem",
+          "space-xs": "0.25rem",
+          "margin": "1rem",
+          "space-md": "0.75rem",
+          "margin-md": "1.5rem",
+          "gutter": "1rem",
+          "space-3xl": "3rem",
+          "gutter-lg": "1.5rem",
+          "space-sm": "0.5rem",
+          "space-2xl": "2rem",
+          "space-xl": "1.5rem",
+          "margin-lg": "2rem"
+        },
+        "fontFamily": {
+          "headline-md": ["Nunito Sans"],
+          "label-sm": ["Open Sans"],
+          "price-md": ["Open Sans"],
+          "display": ["Epilogue"],
+          "body-md": ["Open Sans"],
+          "body-sm": ["Open Sans"],
+          "headline-lg-mobile": ["Epilogue"],
+          "label-md": ["Open Sans"],
+          "body-lg": ["Open Sans"],
+          "headline-sm": ["Nunito Sans"],
+          "price-lg": ["Open Sans"],
+          "headline-lg": ["Epilogue"],
+          "display-mobile": ["Epilogue"]
+        },
+        "fontSize": {
+          "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+          "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+          "price-md": ["20px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "600" }],
+          "display": ["48px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+          "body-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }],
+          "body-sm": ["14px", { "lineHeight": "20px", "letterSpacing": "0.005em", "fontWeight": "400" }],
+          "headline-lg-mobile": ["28px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+          "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+          "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "400" }],
+          "headline-sm": ["20px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "600" }],
+          "price-lg": ["32px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+          "headline-lg": ["36px", { "lineHeight": "42px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+          "display-mobile": ["32px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+        }
+      }
+    }
+  };</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 z-50 bg-surface-light/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(15,23,42,0.04)]"><div class="h-16 max-w-[1200px] mx-auto px-margin lg:px-space-2xl flex items-center justify-between gap-space-lg"><div class="flex items-center gap-space-md"><img alt="eTani Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCkJjzWtUCsMjMuC3OYB9OvIj2yvYx88zNm-mxwGH6hDyKoGjfL7NdHqc-1Ymlutr7FDAwY3nV4V4Us2rUsMDhW6xEPn8-Kq-hO7VC8aGdGRajT5n6tzwFrBO3S8dJoxVARXMpuimoST_gahNQ88PCjnOLK1DDUxw6snVYH_fZUPAqlND2i412TuceWXUn9lMowJFY77UfkuTTxp1xQbRptT_Eg0Nv7zwKzzPo_Ub6t"><a class="font-headline-md text-headline-md font-bold tracking-tight text-primary hover:opacity-90 transition-opacity" data-path="harga" href="#">eTani</a></div><nav class="hidden md:flex items-center p-space-xs rounded-xl bg-surface-container-low/60" data-active-classes="bg-primary-container text-on-primary-container font-label-md text-label-md rounded-xl shadow-sm"><a class="px-space-md py-space-xs font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors rounded-xl" data-path="harga" href="#">Harga</a><a class="px-space-md py-space-xs font-label-md text-label-md bg-primary-container text-on-primary-container rounded-xl shadow-sm font-bold transition-colors" data-path="pasar" href="#">Pasar</a><a class="px-space-md py-space-xs font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors rounded-xl" data-path="berita" href="#">Berita</a><a class="px-space-md py-space-xs font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors rounded-xl" data-path="kalkulator" href="#">Kalkulator</a></nav><div class="flex items-center gap-space-sm"><a class="hidden sm:inline-flex items-center justify-center h-[44px] px-space-md font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all rounded-xl" data-path="listing-baru" href="#">Jual Panen</a><a class="inline-flex items-center justify-center h-[44px] px-space-lg bg-primary text-on-primary font-label-md text-label-md rounded-xl hover:bg-primary-container hover:text-on-primary-container transition-all shadow-sm active:scale-95" data-path="listing-baru" href="#">+ Listing Baru</a><a class="w-9 h-9 rounded-full bg-primary flex items-center justify-center ml-space-xs shrink-0 cursor-pointer shadow-sm hover:opacity-95 transition-opacity" data-path="profil" href="#" title="Profil Petani"><span class="material-symbols-outlined text-on-primary text-[20px]">account_circle</span></a></div></div></header><main class="w-full pt-16 bg-surface"><div class="w-full bg-surface-container-lowest border-b border-border-light shadow-[0_1px_8px_rgba(15,23,42,0.03)] py-1.5 px-margin lg:px-space-2xl overflow-x-auto"><div class="max-w-[1200px] mx-auto flex items-center justify-between gap-space-md text-label-sm font-label-sm min-w-max"><div class="flex items-center gap-1.5 shrink-0"><span class="h-2 w-2 rounded-full bg-price-up animate-pulse"></span><span class="font-bold text-primary tracking-wider uppercase text-[11px]">LIVE BREBES</span></div><div class="flex items-center gap-space-lg text-on-surface"><div class="flex items-center gap-1.5"><span class="text-on-surface-variant">Bawang Merah Super:</span><strong class="tabular-nums">Rp 32.500/kg</strong><span class="text-price-up font-bold flex items-center gap-0.5 text-[11px]">▲ +3,8%</span></div><span class="text-outline-variant">•</span><div class="flex items-center gap-1.5"><span class="text-on-surface-variant">Bawang Merah Medium:</span><strong class="tabular-nums">Rp 27.000/kg</strong><span class="text-price-up font-bold flex items-center gap-0.5 text-[11px]">▲ +1,5%</span></div><span class="text-outline-variant">•</span><div class="flex items-center gap-1.5"><span class="text-on-surface-variant">Cabai Rawit Merah:</span><strong class="tabular-nums">Rp 48.000/kg</strong><span class="text-price-down font-bold flex items-center gap-0.5 text-[11px]">▼ -2,1%</span></div><span class="text-outline-variant">•</span><div class="flex items-center gap-1.5"><span class="text-on-surface-variant">Cabai Merah Keriting:</span><strong class="tabular-nums">Rp 36.000/kg</strong></div></div></div></div><div class="flex flex-col w-full">
+<!-- Subtle ambient glow background decoration -->
+<div class="relative w-full max-w-[1200px] mx-auto px-margin lg:px-space-2xl py-space-xl">
+<div class="absolute -top-10 left-1/4 w-96 h-96 bg-primary/5 rounded-full blur-3xl pointer-events-none -z-10"></div>
+<div class="absolute top-48 right-10 w-80 h-80 bg-secondary-container/20 rounded-full blur-3xl pointer-events-none -z-10"></div>
+<!-- Pilot Region Banner Strip -->
+<div class="mb-space-xl flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm p-space-md rounded-xl bg-surface-container-high/70 backdrop-blur-md shadow-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-primary text-on-primary">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">agriculture</span>
+</span>
+<div class="min-w-0">
+<p class="font-label-md text-label-md text-primary font-bold truncate">Pilot Project: Sentra Pertanian Kab. Brebes</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Listing langsung terhubung ke jaringan pembeli Jawa Tengah &amp; Jabodetabek</p>
+</div>
+</div>
+<div class="flex items-center gap-space-xs shrink-0 self-start sm:self-center">
+<span class="inline-flex items-center gap-1.5 px-space-sm py-1 rounded-full bg-surface-container-lowest text-primary font-label-sm text-label-sm shadow-sm font-semibold">
+<span class="h-2 w-2 rounded-full bg-price-up animate-pulse"></span>
+          Aktif Pasar Grosir
+        </span>
+</div>
+</div>
+<!-- Page Structural Grid (Bespoke 2-Column: 7 cols Form + 5 cols Live Helper Summary) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-start">
+<!-- Left Column: Form Core Container (7 Cols) -->
+<section class="lg:col-span-7 flex flex-col gap-space-lg">
+<!-- Main Form Glass Card -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm p-space-lg sm:p-space-2xl">
+<!-- Stepper Header Navigation Component -->
+<div class="mb-space-2xl">
+<div class="flex items-center justify-between mb-space-sm">
+<span class="inline-flex items-center gap-space-xs px-space-sm py-0.5 rounded-full bg-primary/10 text-primary font-label-sm text-label-sm font-bold uppercase tracking-wider">
+                Langkah 2 dari 6
+              </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-price-up">verified</span>
+                1. Komoditas Terpilih
+              </span>
+</div>
+<!-- Visual Progress Dots & Bars -->
+<div class="w-full flex items-center gap-1.5 sm:gap-2">
+<!-- Step 1: Done -->
+<div class="flex-1 flex flex-col gap-1">
+<div class="h-2 rounded-full bg-primary flex items-center justify-end pr-0.5"></div>
+<span class="hidden sm:block font-label-sm text-[11px] text-primary font-semibold truncate">1. Komoditas ✓</span>
+</div>
+<!-- Step 2: Active -->
+<div class="flex-1 flex flex-col gap-1">
+<div class="h-2 rounded-full bg-primary relative">
+<div class="absolute inset-0 bg-primary-dark/40 animate-pulse rounded-full"></div>
+</div>
+<span class="hidden sm:block font-label-sm text-[11px] text-primary font-bold truncate">2. Jumlah Panen</span>
+</div>
+<!-- Step 3: Pending -->
+<div class="flex-1 flex flex-col gap-1">
+<div class="h-2 rounded-full bg-surface-container-highest"></div>
+<span class="hidden sm:block font-label-sm text-[11px] text-text-muted truncate">3. Mutu</span>
+</div>
+<!-- Step 4: Pending -->
+<div class="flex-1 flex flex-col gap-1">
+<div class="h-2 rounded-full bg-surface-container-highest"></div>
+<span class="hidden sm:block font-label-sm text-[11px] text-text-muted truncate">4. Lokasi</span>
+</div>
+<!-- Step 5: Pending -->
+<div class="flex-1 flex flex-col gap-1">
+<div class="h-2 rounded-full bg-surface-container-highest"></div>
+<span class="hidden sm:block font-label-sm text-[11px] text-text-muted truncate">5. Jadwal</span>
+</div>
+<!-- Step 6: Pending -->
+<div class="flex-1 flex flex-col gap-1">
+<div class="h-2 rounded-full bg-surface-container-highest"></div>
+<span class="hidden sm:block font-label-sm text-[11px] text-text-muted truncate">6. Harga</span>
+</div>
+</div>
+</div>
+<!-- Active Step 2 Section -->
+<div class="space-y-space-lg">
+<div>
+<h1 class="font-headline-lg text-headline-md sm:text-headline-lg text-on-surface tracking-tight">
+                Berapa kilogram perkiraan hasil panen Anda?
+              </h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-space-xs">
+                Masukkan estimasi total berat panen. Ongkos angkut nantinya dihitung otomatis berdasarkan kapasitas armada pick-up agar laba bersih Anda transparan.
+              </p>
+</div>
+<!-- Selected Commodity Pill (Quick Recalibration) -->
+<div class="flex items-center justify-between p-space-md rounded-xl bg-surface-container-low">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-lg bg-surface-container-lowest p-1 shadow-sm shrink-0 flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover rounded-md" data-alt="Fresh vibrant red chili peppers harvested in agricultural field Brebes, macro shot bright natural lighting authentic farm photo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPDqcdmUXn-28z74N3MQ0VB49_-s_yqkd2e4l0a7Rb3LA9p0n3l4aouL_lfGZewiMUmAGWsxgD0WLjEsOR7pEnQOc92XngpmF6srkR9mgT05m29PQSIR9qHSF0G-J4VC6Lz9qe-lBuUmjAARAwWwrMNtKTFCm5H-MXBg7OZZR4Dp-xVq5k9d3eRAljKMLas-zCw6fWmJuwvS7F7lF7iUwu7NBgX9f4M7Ru48EUwvA">
+</div>
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-md text-label-md text-on-surface font-bold">Cabai Rawit Merah</span>
+<span class="material-symbols-outlined text-price-up text-[18px]">verified</span>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Kec. Larangan, Brebes · Grade Target A</p>
+</div>
+</div>
+<button class="text-primary font-label-md text-label-md font-semibold hover:underline" type="button">
+                Ubah
+              </button>
+</div>
+<!-- Big Interactive Numeric Input -->
+<div class="space-y-space-xs">
+<label class="block font-label-md text-label-md text-on-surface font-bold" for="panen-weight">
+                Estimasi Berat Panen Total
+              </label>
+<div class="relative flex items-center">
+<input class="w-full h-[64px] pl-space-lg pr-24 rounded-xl bg-surface-container-low font-headline-lg text-[28px] sm:text-[32px] text-on-surface font-bold outline-none focus:ring-2 focus:ring-primary shadow-inner transition-all tabular-nums" id="panen-weight" min="50" step="25" type="number" value="500">
+<div class="absolute right-3 top-1/2 -translate-y-1/2 flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-highest text-on-surface font-label-md text-label-md font-bold">
+<span class="material-symbols-outlined text-[18px] text-primary">scale</span>
+                  kg
+                </div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Min. 50 kg untuk kurir lokal armada Tani.</p>
+</div>
+<!-- Quick Selection Chips -->
+<div class="space-y-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-semibold">Pilihan Cepat:</span>
+<div class="flex flex-wrap gap-2" id="chip-group">
+<button class="chip-btn px-4 py-2.5 rounded-xl bg-surface-container-low font-label-md text-label-md text-on-surface hover:bg-surface-container-high transition-all active:scale-95" data-val="100" type="button">
+                  100 kg
+                </button>
+<button class="chip-btn px-4 py-2.5 rounded-xl bg-surface-container-low font-label-md text-label-md text-on-surface hover:bg-surface-container-high transition-all active:scale-95" data-val="250" type="button">
+                  250 kg
+                </button>
+<button class="chip-btn active-chip px-4 py-2.5 rounded-xl bg-primary text-on-primary font-label-md text-label-md font-bold shadow-sm transition-all active:scale-95" data-val="500" type="button">
+                  500 kg (Terpilih)
+                </button>
+<button class="chip-btn px-4 py-2.5 rounded-xl bg-surface-container-low font-label-md text-label-md text-on-surface hover:bg-surface-container-high transition-all active:scale-95" data-val="1000" type="button">
+                  1.000 kg (1 Ton)
+                </button>
+<button class="chip-btn px-4 py-2.5 rounded-xl bg-surface-container-low font-label-md text-label-md text-on-surface hover:bg-surface-container-high transition-all active:scale-95" data-val="2500" type="button">
+                  2.500 kg
+                </button>
+</div>
+</div>
+<!-- Visual Fleet Load Indicator Card -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex items-start gap-space-md">
+<div class="w-12 h-12 rounded-xl bg-surface-container-highest flex items-center justify-center shrink-0 text-primary">
+<span class="material-symbols-outlined text-[28px]">local_shipping</span>
+</div>
+<div class="flex-1">
+<div class="flex items-center justify-between mb-1">
+<h4 class="font-label-md text-label-md font-bold text-on-surface">Rekomendasi Armada Angkut</h4>
+<span class="font-label-sm text-label-sm text-price-up font-bold bg-price-up/10 px-2 py-0.5 rounded-md">Muatan Ideal 50%</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  Estimasi armada: <strong class="text-on-surface">1 unit Pick-up Colt L300</strong> (Kapasitas wajar 1.000 kg).
+                </p>
+<!-- Mini Load Progress bar -->
+<div class="mt-space-sm w-full bg-surface-container-highest h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full transition-all duration-300" id="fleet-load-bar" style="width: 50%;"></div>
+</div>
+<p class="font-label-sm text-[11px] text-on-surface-variant mt-1">Hemat Rp 450/kg dibanding pengiriman terpisah via ojek bak.</p>
+</div>
+</div>
+<!-- Integrated Step 6 Preview: Interactive Live Price & Brebes Intelligence -->
+<div class="p-space-lg rounded-xl bg-surface-bright shadow-inner space-y-space-md">
+<div class="flex items-center justify-between">
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="px-2 py-0.5 rounded bg-primary/10 text-primary font-label-sm text-label-sm font-bold">Langkah 6 Preview</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Harga Harapan Jual Petani</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Bisa disesuaikan sekarang atau disempurnakan di langkah akhir.</p>
+</div>
+<span class="material-symbols-outlined text-primary text-[24px]">price_change</span>
+</div>
+<!-- Price Input Field -->
+<div class="relative flex items-center">
+<div class="absolute left-4 top-1/2 -translate-y-1/2 font-headline-md text-headline-md text-on-surface-variant font-bold">
+                  Rp
+                </div>
+<input class="w-full h-[56px] pl-14 pr-20 rounded-xl bg-surface-container-lowest font-headline-md text-headline-md text-on-surface font-bold outline-none focus:ring-2 focus:ring-primary shadow-sm tabular-nums" id="target-price" type="text" value="48.000">
+<div class="absolute right-3 top-1/2 -translate-y-1/2 font-label-md text-label-md text-on-surface-variant font-semibold">
+                  / kg
+                </div>
+</div>
+<!-- Live Brebes Market Context Helper Box -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm space-y-space-sm">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-xs">
+<div class="flex items-center gap-space-xs text-on-surface font-label-md text-label-md font-bold">
+<span class="material-symbols-outlined text-price-warning text-[20px]" style="font-variation-settings: 'FILL' 1;">lightbulb</span>
+<span>Harga Pasar Brebes Hari Ini:</span>
+</div>
+<span class="font-price-md text-headline-sm text-primary font-bold tabular-nums">
+                    Rp 47.000 – Rp 50.000 <span class="font-body-sm text-body-sm text-on-surface-variant font-normal">/kg</span>
+</span>
+</div>
+<!-- Transparency chips -->
+<div class="flex flex-wrap items-center gap-2 pt-1">
+<span class="inline-flex items-center gap-1 px-space-sm py-1 rounded-lg bg-surface-container text-on-surface font-label-sm text-label-sm">
+<span class="h-1.5 w-1.5 rounded-full bg-primary"></span>
+                    Komunitas: <strong>Rp 48.500</strong> (n=14 · 2 jam lalu)
+                  </span>
+<span class="inline-flex items-center gap-1 px-space-sm py-1 rounded-lg bg-surface-container text-on-surface font-label-sm text-label-sm">
+<span class="h-1.5 w-1.5 rounded-full bg-policy-info"></span>
+                    PIHPS Brebes: <strong>Rp 49.200</strong>
+</span>
+</div>
+<!-- Status Badge Matching Guidance -->
+<div class="flex items-center gap-space-xs pt-1">
+<span class="inline-flex items-center gap-1 text-price-up font-label-md text-label-md font-bold bg-price-up/10 px-space-sm py-1 rounded-lg">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+                    Sesuai rata-rata pasar setempat ✓
+                  </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant hidden sm:inline">Peluang terjual &gt; 85% dalam 24 jam</span>
+</div>
+</div>
+</div>
+<!-- Action Buttons Footer -->
+<div class="pt-space-md space-y-space-md">
+<div class="flex flex-col-reverse sm:flex-row items-center gap-space-md">
+<button class="w-full sm:w-auto h-[48px] px-space-lg rounded-xl bg-surface-container-high text-on-surface font-label-md text-label-md hover:bg-surface-container-highest transition-all flex items-center justify-center gap-space-xs active:scale-95" type="button">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+                  Kembali ke Komoditas
+                </button>
+<button class="w-full sm:flex-1 h-[52px] px-space-xl rounded-xl bg-primary text-on-primary font-headline-sm text-headline-sm hover:bg-primary-container hover:text-on-primary-container transition-all flex items-center justify-center gap-space-sm shadow-md active:scale-95" id="btn-submit-step" type="button">
+<span>Lanjut ke Kualitas &amp; Mutu</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+</div>
+<!-- Autosave & Demo Signal Footer -->
+<div class="flex flex-col sm:flex-row items-center justify-between text-on-surface-variant gap-2 pt-space-xs">
+<div class="flex items-center gap-1.5 font-label-sm text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-price-up">cloud_done</span>
+<span>Draf listing tersimpan otomatis (11:42 WIB)</span>
+</div>
+<div class="font-label-sm text-label-sm text-text-muted">
+                  Batal listing kapan pun tanpa penalti
+                </div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Right Column: Helper Card & Realtime Economic Calculator (5 Cols) -->
+<aside class="lg:col-span-5 flex flex-col gap-space-lg">
+<!-- Live Listing Draft Summary Bento Card -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm p-space-lg space-y-space-md">
+<div class="flex items-center justify-between">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Ringkasan Listing Anda</h2>
+<span class="px-space-sm py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-bold">
+              Draf Siap Kirim
+            </span>
+</div>
+<!-- Commodity Visual Spec Sheet -->
+<div class="space-y-space-sm">
+<div class="flex items-center justify-between p-space-sm rounded-lg bg-surface-container-low">
+<span class="font-label-md text-label-md text-on-surface-variant">Komoditas:</span>
+<span class="font-label-md text-label-md text-on-surface font-bold">Cabai Rawit Merah</span>
+</div>
+<div class="flex items-center justify-between p-space-sm rounded-lg bg-surface-container-low">
+<span class="font-label-md text-label-md text-on-surface-variant">Sentra Panen:</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">Kec. Larangan, Brebes</span>
+</div>
+<div class="flex items-center justify-between p-space-sm rounded-lg bg-surface-container-low">
+<span class="font-label-md text-label-md text-on-surface-variant">Target Mutu:</span>
+<span class="font-label-md text-label-md text-primary font-bold">Grade A (Petik Merah Segar)</span>
+</div>
+<div class="flex items-center justify-between p-space-sm rounded-lg bg-surface-container-low">
+<span class="font-label-md text-label-md text-on-surface-variant">Jadwal Petik:</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">Sabtu, 26 Okt 2024</span>
+</div>
+</div>
+<!-- Calculated Gross Projection -->
+<div class="p-space-md rounded-xl bg-surface-container">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider font-bold">Potensi Bruto Panen:</span>
+<span class="material-symbols-outlined text-[18px] text-primary">payments</span>
+</div>
+<div class="flex items-baseline gap-2">
+<span class="font-price-lg text-price-lg text-primary font-bold tabular-nums" id="gross-calc">Rp 24.000.000</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">(500 kg × Rp 48.000)</span>
+</div>
+<p class="font-label-sm text-[12px] text-on-surface-variant mt-1">
+              Estimasi laba bersih setelah kurir pick-up terdekat: <strong>Rp 23.450.000</strong>
+</p>
+</div>
+</div>
+<!-- Field Photo Verification Card -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden">
+<div class="relative h-44 w-full">
+<img class="w-full h-full object-cover" data-alt="Indonesian smallholder farmer standing with pride in red chili pepper farm field under morning sunlight Brebes Central Java lush green foliage" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDC5YPR-yVpMmLfBcNTk9A4nqceVDsrdzpn_qLvvV5pxKW9sbh4zYcLRqVfu6JqiM3XCvQajRbloJfmH9EUVsU1HKVU7207PXzLB4E687aNh38pT5oG46FJns2FXFJDdrYW1zeqdtQQlD_1kaMQG3Gbhy1w20XHcB9AhxITZm_BTX7GhyznHjmLyoHjdSv92RROk0WjMmAwn-dQ8cW0rjQCf-rpjC6vZZRYdHfDEmw">
+<div class="absolute inset-0 bg-gradient-to-t from-base-dark/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-3 left-4 right-4 text-surface-light">
+<p class="font-label-md text-label-md font-bold">Kebun Pak Slamet Riyadi</p>
+<p class="font-body-sm text-body-sm text-surface-light/80">Petani Terverifikasi · 12x Transaksi Sukses eTani</p>
+</div>
+</div>
+<div class="p-space-md">
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Listing Anda akan langsung dikirimkan ke 34 pengepul dan jaringan restoran terverifikasi di Jawa Tengah &amp; DKI Jakarta begitu divalidasi.
+            </p>
+</div>
+</div>
+<!-- Keuntungan Listing di eTani Card -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm p-space-lg space-y-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="flex h-7 w-7 items-center justify-center rounded-full bg-secondary-fixed text-on-secondary-fixed">
+<span class="material-symbols-outlined text-[18px]">workspace_premium</span>
+</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Keuntungan Buat Listing di eTani</h3>
+</div>
+<ul class="space-y-space-md">
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-price-up text-[20px] shrink-0 mt-0.5">verified_user</span>
+<div>
+<strong class="font-label-md text-label-md text-on-surface block">Langsung dicocokkan pembeli valid</strong>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Restoran ternama, grosir induk PIER, dan industri sambal skala nasional.</span>
+</div>
+</li>
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-price-up text-[20px] shrink-0 mt-0.5">calculate</span>
+<div>
+<strong class="font-label-md text-label-md text-on-surface block">Hitung laba bersih riil otomatis</strong>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Sistem mengkalkulasi ongkos angkut nyata sesuai rute dan armada pick-up.</span>
+</div>
+</li>
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-price-up text-[20px] shrink-0 mt-0.5">handshake</span>
+<div>
+<strong class="font-label-md text-label-md text-on-surface block">Tanpa komisi tersembunyi tengkulak</strong>
+<span class="font-body-sm text-body-sm text-on-surface-variant">100% harga kesepakatan langsung diterima petani melalui rekening atau tunai aman.</span>
+</div>
+</li>
+</ul>
+<div class="pt-space-sm">
+<a class="w-full inline-flex items-center justify-center gap-1 text-primary font-label-md text-label-md font-bold hover:underline py-2" href="#">
+<span>Pelajari Mekanisme Escrow &amp; Penjemputan Panen</span>
+<span class="material-symbols-outlined text-[16px]">open_in_new</span>
+</a>
+</div>
+</div>
+<!-- Help Desk Petani Card -->
+<div class="p-space-md rounded-xl bg-surface-container-high/50 flex items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[28px]">support_agent</span>
+<div>
+<p class="font-label-md text-label-md text-on-surface font-bold">Butuh Bantuan Petugas Lapang?</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Koordinator Brebes: Mas Yanto (0812-xxxx)</p>
+</div>
+</div>
+<button class="px-space-md py-1.5 rounded-lg bg-surface-container-lowest text-primary font-label-md text-label-md font-bold shadow-sm hover:bg-surface-container" type="button">
+            Hubungi
+          </button>
+</div>
+</aside>
+</div>
+</div>
+<!-- Interactive Logic for Input, Dynamic Gross Projection, and Quick Chips -->
+<script>
+    (function initListingFlow() {
+      const weightInput = document.getElementById('panen-weight');
+      const targetPrice = document.getElementById('target-price');
+      const grossCalc = document.getElementById('gross-calc');
+      const loadBar = document.getElementById('fleet-load-bar');
+      const chips = document.querySelectorAll('.chip-btn');
+      const submitBtn = document.getElementById('btn-submit-step');
+
+      function formatRupiah(num) {
+        return 'Rp ' + num.toLocaleString('id-ID');
+      }
+
+      function updateCalculation() {
+        const weight = parseFloat(weightInput.value) || 0;
+        // Clean price input string
+        const cleanPrice = parseFloat(targetPrice.value.replace(/[^0-9]/g, '')) || 0;
+        const totalGross = weight * cleanPrice;
+        
+        if (grossCalc) {
+          grossCalc.textContent = formatRupiah(totalGross);
+        }
+
+        // Fleet Capacity indicator (L300 capacity ~ 1000 kg)
+        if (loadBar) {
+          const percentage = Math.min(Math.round((weight / 1000) * 100), 100);
+          loadBar.style.width = percentage + '%';
+        }
+      }
+
+      // Chip Selection event
+      chips.forEach(function(chip) {
+        chip.addEventListener('click', function() {
+          chips.forEach(c => {
+            c.classList.remove('bg-primary', 'text-on-primary', 'font-bold', 'shadow-sm', 'active-chip');
+            c.classList.add('bg-surface-container-low', 'text-on-surface');
+            if (c.dataset.val === "500") {
+              c.textContent = "500 kg";
+            }
+          });
+
+          this.classList.remove('bg-surface-container-low', 'text-on-surface');
+          this.classList.add('bg-primary', 'text-on-primary', 'font-bold', 'shadow-sm', 'active-chip');
+          
+          const val = this.getAttribute('data-val');
+          weightInput.value = val;
+          updateCalculation();
+        });
+      });
+
+      if (weightInput) {
+        weightInput.addEventListener('input', function() {
+          // Sync chips if user inputs custom
+          chips.forEach(c => {
+            if (c.getAttribute('data-val') === weightInput.value) {
+              c.classList.add('bg-primary', 'text-on-primary', 'font-bold');
+            } else {
+              c.classList.remove('bg-primary', 'text-on-primary', 'font-bold');
+              c.classList.add('bg-surface-container-low', 'text-on-surface');
+            }
+          });
+          updateCalculation();
+        });
+      }
+
+      if (targetPrice) {
+        targetPrice.addEventListener('input', updateCalculation);
+      }
+
+      if (submitBtn) {
+        submitBtn.addEventListener('click', function() {
+          const originalText = submitBtn.innerHTML;
+          submitBtn.innerHTML = '<span class="material-symbols-outlined animate-spin text-[20px]">sync</span> Memvalidasi Kuota...';
+          setTimeout(function() {
+            submitBtn.innerHTML = '<span class="material-symbols-outlined text-[20px]">check</span> Tersimpan! Membuka Langkah 3';
+            setTimeout(function() {
+              submitBtn.innerHTML = originalText;
+            }, 1200);
+          }, 600);
+        });
+      }
+
+      updateCalculation();
+    })();
+  </script>
+</div></main><footer class="w-full bg-surface-container-low shadow-[0_1px_8px_rgba(15,23,42,0.03)] py-space-xl mt-space-3xl"><div class="max-w-[1200px] mx-auto px-margin lg:px-space-2xl"><div class="flex flex-col md:flex-row items-center justify-between gap-space-md text-center md:text-left"><div class="flex flex-col sm:flex-row items-center gap-2 font-body-sm text-body-sm text-on-surface-variant"><span class="inline-flex items-center gap-space-xs px-space-sm py-0.5 rounded-lg bg-surface-container-high font-label-sm text-label-sm text-on-surface font-semibold">Data demo · eTani Tim Sigiters</span><span class="hidden sm:inline text-outline-variant">|</span><span>Harga referensi, bukan harga transaksi.</span></div><div class="flex items-center gap-2 font-label-sm text-label-sm"><a class="text-primary hover:text-on-surface transition-colors underline-offset-4 hover:underline" href="https://pihps.bi.go.id" rel="noopener noreferrer" target="_blank">PIHPS Nasional</a><span class="text-outline-variant">·</span><a class="text-primary hover:text-on-surface transition-colors underline-offset-4 hover:underline" href="https://bapanas.go.id" rel="noopener noreferrer" target="_blank">Bapanas RI</a></div></div></div></footer>
+
+</body></html>
